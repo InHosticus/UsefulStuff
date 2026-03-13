@@ -1,0 +1,16 @@
+Setting Entra ID user as a local admin (Run PowerShell as administrator)
+
+net localgroup "Administrators" "AzureAD\username@yourorg.com" /add
+
+To check user group memberships:
+net localgroup administrators
+
+
+Other useful commands:
+
+To temp disable execution policy so you can run scripts in PowerShell :
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
+ 
+
+Change default sleep time on AC power to NEVER
+powercfg /change standby-timeout-ac 0
